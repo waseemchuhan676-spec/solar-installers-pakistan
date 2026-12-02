@@ -138,6 +138,9 @@
       table.prices th { font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-soft); }
       table.prices td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
       .note { font-size: .85rem; color: var(--ink-soft); margin-top: 12px; }
+      .faq h3 { font-size: 1rem; margin-bottom: 4px; }
+      .faq p { margin: 0 0 14px; font-size: .94rem; }
+      .faq p:last-child { margin-bottom: 0; }
       .warn { background: var(--red-soft); border: 1px solid var(--red); border-radius: 12px; padding: 18px 20px; }
       .warn h3 { color: var(--red); font-size: 1.1rem; margin-bottom: 6px; }
       .warn p { margin: 0; font-size: .94rem; }
