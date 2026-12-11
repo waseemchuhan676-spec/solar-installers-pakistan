@@ -136,6 +136,31 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://solar-installers-pakistan.vercel.app/canada/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/canada/toronto.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/canada/calgary.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/canada/vancouver.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/canada/solar-panel-installation-cost.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://solar-installers-pakistan.vercel.app/add-listing.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
