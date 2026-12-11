@@ -106,6 +106,36 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://solar-installers-pakistan.vercel.app/india/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/india/delhi.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/india/mumbai.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/india/ahmedabad.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/india/surat.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/india/solar-panel-installation-cost.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://solar-installers-pakistan.vercel.app/add-listing.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
