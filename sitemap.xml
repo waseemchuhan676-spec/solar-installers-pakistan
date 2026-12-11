@@ -71,6 +71,41 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://solar-installers-pakistan.vercel.app/south-africa/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/south-africa/johannesburg.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/south-africa/cape-town.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/south-africa/durban.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/south-africa/pretoria.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/south-africa/solar-panel-installation-cost.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://solar-installers-pakistan.vercel.app/south-africa/commercial-solar-installers.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://solar-installers-pakistan.vercel.app/add-listing.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
